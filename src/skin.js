@@ -44,7 +44,7 @@ export function securityHeaders(extra = {}) {
     "X-Frame-Options": "DENY",
     "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
     "Content-Security-Policy":
-      "default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.gokhan.vc https://api.curb.numetal.xyz; base-uri 'self'; form-action 'self' https://api.gokhan.vc; frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; object-src 'none'",
+      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.gokhan.vc https://api.curb.numetal.xyz; base-uri 'self'; form-action 'self' https://api.gokhan.vc; frame-src; frame-ancestors 'none'; object-src 'none'",
     ...extra,
   };
   for (const k of Object.keys(headers)) {
@@ -207,7 +207,6 @@ export const SHARED_CSS = `
   footer a { color: var(--muted); }
   footer a:hover { color: var(--fg); }
   form { display: grid; gap: 0.75rem; max-width: 28rem; }
-  .cf-turnstile, .cf-turnstile iframe { display: block; width: 100%; max-width: 100%; }
   input[type="email"] {
     font-family: var(--mono); font-size: 0.9rem; padding: 0.65rem 0.75rem;
     border: 1px solid var(--line); background: var(--code-bg); color: var(--fg);

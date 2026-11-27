@@ -1303,10 +1303,8 @@ export function newsletterHtml(origin) {
       <input type="hidden" name="site" value="curb"/>
       <label class="meta" for="email">Email</label>
       <input id="email" name="email" type="email" required placeholder="you@example.com" autocomplete="email"/>
-      <div class="cf-turnstile" data-sitekey="0x4AAAAAAEG8CWZN8yq8G3kt" data-theme="auto" data-size="flexible"></div>
       <button type="submit" title="Subscribe via api.gokhan.vc (site=curb)">Subscribe</button>
     </form>
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
     <p class="muted" style="margin-top:1rem">
       Latest: <a href="${origin}${DISPATCH_COMPLEMENTS.path}" data-latest-post>${DISPATCH_COMPLEMENTS.title}</a>
       · <a href="${origin}/dispatch">All dispatches</a>.
