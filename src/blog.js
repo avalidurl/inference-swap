@@ -1299,11 +1299,11 @@ export function newsletterHtml(origin) {
     <p class="muted">
       One estate list across Numetal / Ishtar / CURB / the studio. Signal only. Double opt-in.
     </p>
-    <form method="POST" action="https://api.gokhan.vc/newsletter/subscribe">
+    <form method="POST" action="https://gokhanturhan.com/newsletter/subscribe">
       <input type="hidden" name="site" value="curb"/>
       <label class="meta" for="email">Email</label>
       <input id="email" name="email" type="email" required placeholder="you@example.com" autocomplete="email"/>
-      <button type="submit" title="Subscribe via api.gokhan.vc (site=curb)">Subscribe</button>
+      <button type="submit" title="Subscribe to the journal list">Subscribe</button>
     </form>
     <p class="muted" style="margin-top:1rem">
       Latest: <a href="${origin}${DISPATCH_COMPLEMENTS.path}" data-latest-post>${DISPATCH_COMPLEMENTS.title}</a>

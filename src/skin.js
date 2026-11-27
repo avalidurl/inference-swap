@@ -44,7 +44,7 @@ export function securityHeaders(extra = {}) {
     "X-Frame-Options": "DENY",
     "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
     "Content-Security-Policy":
-      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.gokhan.vc https://api.curb.numetal.xyz; base-uri 'self'; form-action 'self' https://api.gokhan.vc; frame-src; frame-ancestors 'none'; object-src 'none'",
+      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.gokhan.vc https://api.curb.numetal.xyz; base-uri 'self'; form-action 'self' https://gokhanturhan.com; frame-src; frame-ancestors 'none'; object-src 'none'",
     ...extra,
   };
   for (const k of Object.keys(headers)) {
