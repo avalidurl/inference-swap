@@ -9,7 +9,7 @@
     "tail": "wrangler tail"
   },
   "dependencies": {
-    "agents": "0.17.3"
+    "agents": "0.34.1"
   },
   "devDependencies": {
     "typescript": "5.8.3",
