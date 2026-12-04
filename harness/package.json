@@ -12,7 +12,7 @@
     "agents": "0.17.3"
   },
   "devDependencies": {
-    "typescript": "5.8.3",
+    "typescript": "7.0.2",
     "wrangler": "4.106.0"
   }
 }
