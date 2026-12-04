@@ -13,7 +13,7 @@
     "tail": "wrangler tail"
   },
   "dependencies": {
-    "mermaid": "11.12.2",
+    "mermaid": "12.4.0",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "vite": "8.0.16",
