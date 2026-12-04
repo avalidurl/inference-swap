@@ -17,7 +17,7 @@
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "vite": "8.0.16",
-    "vocs": "2.0.15",
+    "vocs": "2.14.1",
     "waku": "1.0.0-beta.3"
   },
   "devDependencies": {
